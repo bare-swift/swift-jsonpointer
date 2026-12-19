@@ -2,6 +2,9 @@
 // Copyright (c) 2026 The bare-swift Project Authors.
 
 /// Errors thrown by ``JSONPointer`` parsing initializers.
+///
+/// This enum is not frozen: a later minor release may add cases. Include a
+/// `default:` case when you `switch` over it.
 public enum JSONPointerError: Error, Equatable, Sendable {
     /// A non-empty pointer that does not start with `/`.
     case missingLeadingSlash
